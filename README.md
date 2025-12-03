@@ -26,13 +26,13 @@
 
 
 # Iniciar servidor
-    '''
-    /workspaces/servidor/minecraft/run_crafty.sh
-    '''
-    Abrir outro Powershell
-    '''
-    Playit
-    '''
+'''
+/workspaces/servidor/minecraft/run_crafty.sh
+'''
+Abrir outro Powershell
+'''
+Playit
+'''
 
 # ip do servidor
     '''
