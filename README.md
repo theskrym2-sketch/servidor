@@ -2,13 +2,13 @@
     
     1. Blues_Better_Monstersv0.11.zip (texturas de monstros)
 
-    2. FA+All_Extensions-v1.6.zip (Fresh Animations - base principal)
+    2. -1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip (animações adicionais)
+ 
+    3. FA+All_Extensions-v1.6.zip (Fresh Animations - base principal)
 
-    3. FreshAnimations_v1.10.1.zip (se for diferente do anterior, ajuste conforme versão)
+    4. FreshAnimations_v1.10.1.zip (se for diferente do anterior, ajuste conforme versão)
 
-    4. TrailerPlayerAnimations_v0.6.zip (animações específicas de player)
-
-    5. -1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip (animações adicionais)
+    5. TrailerPlayerAnimations_v0.6.zip (animações específicas de player)
 
     6. EnderEyes_1.21.9_v3.1.zip (texturas específicas de enderman/olhos)
 
@@ -29,7 +29,7 @@
 
 Abrir outro Powershell
 
-    Playit
+    playit
 
 
 # ip do servidor
